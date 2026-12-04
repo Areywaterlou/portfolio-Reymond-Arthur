@@ -1492,3 +1492,6 @@ button:focus-visible,
     font-size: 0.72rem;
     color: var(--text-muted);
 }
+/* ======= Remplacement des styles inline (compatibilité CSP) ======= */
+.hero-skills { margin-top: 3rem; }
+.hero-skills .section-title { font-size: 1.5rem; text-align: left; margin-bottom: 1.5rem; }
